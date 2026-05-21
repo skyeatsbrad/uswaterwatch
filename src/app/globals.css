@@ -1,7 +1,7 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
+  --background: #f8fafc;
   --foreground: #171717;
 }
 
@@ -12,15 +12,84 @@
   --font-mono: var(--font-geist-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-sans, Arial, Helvetica, sans-serif);
+}
+
+/* Leaflet overrides */
+.leaflet-container {
+  font-family: inherit;
+  z-index: 1;
+  height: 100% !important;
+  width: 100% !important;
+}
+
+.custom-marker {
+  background: transparent !important;
+  border: none !important;
+}
+
+.leaflet-popup-content-wrapper {
+  border-radius: 14px !important;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12) !important;
+  border: 1px solid rgba(0, 0, 0, 0.06) !important;
+}
+
+.leaflet-popup-content {
+  margin: 14px 18px !important;
+  line-height: 1.5 !important;
+}
+
+.leaflet-popup-tip {
+  box-shadow: none !important;
+}
+
+/* Marker cluster overrides — rounded, modern look */
+.marker-cluster-small {
+  background-color: rgba(59, 130, 246, 0.15) !important;
+}
+.marker-cluster-small div {
+  background-color: rgba(59, 130, 246, 0.75) !important;
+  color: white !important;
+  font-weight: 700;
+  font-size: 12px;
+  border-radius: 50% !important;
+  box-shadow: 0 2px 8px rgba(59, 130, 246, 0.3);
+}
+.marker-cluster-medium {
+  background-color: rgba(99, 102, 241, 0.15) !important;
+}
+.marker-cluster-medium div {
+  background-color: rgba(99, 102, 241, 0.75) !important;
+  color: white !important;
+  font-weight: 700;
+  font-size: 12px;
+  border-radius: 50% !important;
+  box-shadow: 0 2px 8px rgba(99, 102, 241, 0.3);
+}
+.marker-cluster-large {
+  background-color: rgba(236, 72, 153, 0.15) !important;
+}
+.marker-cluster-large div {
+  background-color: rgba(236, 72, 153, 0.75) !important;
+  color: white !important;
+  font-weight: 700;
+  font-size: 12px;
+  border-radius: 50% !important;
+  box-shadow: 0 2px 8px rgba(236, 72, 153, 0.3);
+}
+
+.marker-cluster {
+  border-radius: 50% !important;
+}
+
+/* Hide Leaflet attribution for cleaner UI */
+.leaflet-control-attribution {
+  font-size: 9px !important;
+  background: rgba(255, 255, 255, 0.7) !important;
+  backdrop-filter: blur(4px);
+  border-radius: 4px !important;
+  padding: 2px 6px !important;
 }

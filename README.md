@@ -1,4 +1,21 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# AquaHub — Unified US Water Data Platform
+
+A production-ready web application that aggregates publicly available water body data from US federal agencies into a single, searchable, map-driven interface.
+
+## Features
+
+- 🗺️ **Interactive Map** — Leaflet map with marker clustering for thousands of monitoring locations
+- 🔍 **Unified Search** — Search across USGS and NOAA stations by name, state, or map viewport
+- 📊 **Real-time Charts** — Time series visualization with Recharts (water level, discharge, temperature)
+- 📋 **Detail Pages** — Per-station metadata, latest readings, historical data, and mini-map
+- ⚡ **Smart Caching** — LRU cache prevents API rate limiting and improves response times
+
+## Data Sources
+
+| Source | Coverage | Data Types |
+|--------|----------|------------|
+| **USGS** | 10,000+ active stations | Water level, discharge, temperature, DO, turbidity |
+| **NOAA CO-OPS** | 300+ coastal & Great Lakes stations | Water levels, tidal data |
 
 ## Getting Started
 

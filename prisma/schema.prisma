@@ -1,0 +1,31 @@
+datasource db {
+  provider = "sqlite"
+}
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+model Station {
+  id                String   @id // source-prefixed: "usgs:01646500"
+  source            String
+  sourceId          String
+  name              String
+  type              String
+  latitude          Float
+  longitude         Float
+  state             String
+  county            String?
+  huc               String?
+  elevation         Float?
+  drainageArea      Float?
+  availableParams   String   @default("[]") // JSON array
+  metadata          String   @default("{}") // JSON object
+  lastSyncedAt      DateTime @default(now())
+
+  @@index([source])
+  @@index([state])
+  @@index([type])
+  @@index([latitude, longitude])
+  @@index([name])
+}
