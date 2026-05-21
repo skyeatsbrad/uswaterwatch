@@ -8,8 +8,8 @@ export default function Header() {
           </svg>
         </div>
         <div className="flex items-baseline gap-1.5">
-          <span className="text-lg font-bold text-white tracking-tight">AquaHub</span>
-          <span className="text-xs text-blue-200 hidden sm:inline">US Water Monitoring</span>
+          <span className="text-lg font-bold text-white tracking-tight">US Water Watch</span>
+          <span className="text-xs text-blue-200 hidden sm:inline">Real-Time Monitoring</span>
         </div>
       </a>
 

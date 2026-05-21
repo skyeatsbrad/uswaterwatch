@@ -1,4 +1,6 @@
-# AquaHub — Unified US Water Data Platform
+# US Water Watch — Real-Time US Water Monitoring
+
+Track real-time water levels, river discharge, and conditions at **13,000+ USGS and NOAA monitoring stations** across the United States.
 
 A production-ready web application that aggregates publicly available water body data from US federal agencies into a single, searchable, map-driven interface.
 

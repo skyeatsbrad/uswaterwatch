@@ -14,8 +14,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "AquaHub — US Water Data",
-  description: "Unified access to publicly available water body data across the United States. Real-time water levels, discharge, and quality data from USGS, NOAA, and more.",
+  title: "US Water Watch — Real-Time Water Levels & Data",
+  description: "Track real-time water levels, river discharge, and conditions at 13,000+ USGS and NOAA monitoring stations across the United States. Free, open water data.",
 };
 
 export default function RootLayout({

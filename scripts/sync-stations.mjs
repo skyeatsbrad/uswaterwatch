@@ -121,7 +121,7 @@ async function fetchNOAAStations() {
 }
 
 async function main() {
-  console.log('🌊 AquaHub Station Sync');
+  console.log('🌊 US Water Watch — Station Sync');
   console.log(`   Database: ${DB_PATH}\n`);
 
   const db = new Database(DB_PATH);

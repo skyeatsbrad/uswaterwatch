@@ -131,7 +131,7 @@ export const noaaAdapter: SourceAdapter = {
       units: 'english',
       time_zone: 'gmt',
       format: 'json',
-      application: 'AquaHub',
+      application: 'USWaterWatch',
     });
 
     const res = await fetch(`${DATA_URL}?${params}`);
@@ -166,7 +166,7 @@ export const noaaAdapter: SourceAdapter = {
       units: 'english',
       time_zone: 'gmt',
       format: 'json',
-      application: 'AquaHub',
+      application: 'USWaterWatch',
     });
 
     if (params.startDate && params.endDate) {
